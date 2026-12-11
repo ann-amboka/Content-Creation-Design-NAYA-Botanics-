@@ -286,14 +286,7 @@ Creative concepts:
 
 The following boards present the overall creative direction and proposed content collection.
 
-<p align="center">
-  <img src="assets/visual-references/premium-skincare-content-collection-preview.png" width="850" alt="Premium Skincare Content Collection">
-</p>
-
-<p align="center">
-  <img src="assets/visual-references/20-piece-content-collection-preview.png" width="850" alt="20 Piece Content Collection">
-</p>
-
+![Collection](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/20-piece-content-collection-preview.png)
 ---
 
 ## 08. CONTENT COPY & MESSAGING
