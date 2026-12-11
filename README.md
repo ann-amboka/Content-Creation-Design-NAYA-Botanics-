@@ -211,9 +211,7 @@ Creative concepts:
 
 **Slide 1 — Cover**
 
-<p align="center">
-  <img src="assets/carousels/01-cover.jpg" width="400" alt="Skincare Routine Carousel Cover">
-</p>
+![Carousels](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/carousel-sequence-preview.jpg)
 
 **Slide 2 — Cleanse**
 
