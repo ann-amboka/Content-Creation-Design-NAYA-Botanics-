@@ -211,7 +211,7 @@ Creative concepts:
 
 **Slide 1 — Cover**
 
-![Carousels](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/carousel-sequence-preview.jpg)
+![Carousels](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/01-cover.jpg)
 
 **Slide 2 — Cleanse**
 
