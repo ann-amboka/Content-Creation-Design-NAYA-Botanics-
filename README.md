@@ -89,9 +89,7 @@ The visual identity combines botanical elements, sophisticated typography, natur
 
 ### Brand Moodboard
 
-<p align="center">
-  <img src="assets/brand-identity/brand-moodboard-and-creative-direction.png" width="850" alt="NAYA Botanics Moodboard">
-</p>
+![Moodboard](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/brand-moodboard-and-creative-direction.png)
 
 ### Brand Identity & Photography Direction
 
