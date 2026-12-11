@@ -2,7 +2,7 @@
 
 > Premium Botanical Skincare | Social Media Content Creation | Creative Direction
 
-![moodboard](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/brand-moodboard-and-creative-direction.png)
+![moodboard](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/01-cover.jpg)
 <p align="center">
   <strong>Natural Care. Lasting Beauty.</strong>
 </p>
