@@ -98,7 +98,7 @@ The visual identity combines botanical elements, sophisticated typography, natur
 <p align="center">
   <img src="assets/brand-identity/brand-identity-and-photography-board.png" width="850" alt="Brand Identity and Photography">
 </p>
-
+![Brandidentity](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/brand-identity-and-photography-board.png)
 ### Brand Strategy & Visual System
 
 <p align="center">
