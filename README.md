@@ -215,9 +215,7 @@ Creative concepts:
 
 **Slide 2 — Cleanse**
 
-<p align="center">
-  <img src="assets/carousels/02-cleanse.jpg" width="400" alt="Cleanse Slide">
-</p>
+![Cleanse](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/02-cleanse.jpg)
 
 **Slide 3 — Treat**
 
