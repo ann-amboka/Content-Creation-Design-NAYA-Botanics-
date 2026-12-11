@@ -223,7 +223,6 @@ Creative concepts:
 
 ![Moisture](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/04-moisturise.jpg)
 
-[View Complete Carousel Preview](assets/carousels/carousel-sequence-preview.jpg)
 
 ### C. SKINCARE INFOGRAPHICS
 
@@ -265,9 +264,7 @@ Creative concepts:
 2. The Everyday Essentials Bundle.
 3. Your Skincare, Simplified.
 
-<p align="center">
-  <img src="assets/campaigns/social-media-creative-pair-preview.png" width="800" alt="NAYA Campaign Creative Preview">
-</p>
+
 
 ### G. INSTAGRAM STORIES
 
