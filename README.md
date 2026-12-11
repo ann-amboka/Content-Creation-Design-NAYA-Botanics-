@@ -235,9 +235,7 @@ Creative concepts:
 2. A Closer Look at Aloe Vera.
 3. Understanding Skincare Ingredients.
 
-<p align="center">
-  <img src="assets/infographics/skincare-routine-infographic-preview.png" width="750" alt="Skincare Routine Infographic">
-</p>
+![skincare](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/skincare-routine-infographic-preview.png)
 
 ### D. BRAND LIFESTYLE
 
