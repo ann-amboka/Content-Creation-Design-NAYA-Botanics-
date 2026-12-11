@@ -195,9 +195,7 @@ Creative concepts:
 3. Make Moisture Part of Your Routine.
 4. Meet the NAYA Collection.
 
-<p align="center">
-  <img src="assets/campaigns/naya-product-promotion-and-routine-creative-preview.png" width="800" alt="Product Promotional Designs">
-</p>
+![Product](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/naya-product-promotion-and-routine-creative-preview.png)
 
 ### B. SKINCARE EDUCATIONAL CAROUSELS
 
