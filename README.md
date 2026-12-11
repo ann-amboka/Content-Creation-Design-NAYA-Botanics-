@@ -281,10 +281,7 @@ Creative concepts:
 4. Your Self-Care Reminder.
 5. Discover the NAYA Collection.
 
-<p align="center">
-  <img src="assets/stories/instagram-stories-and-feed-concepts-preview.png" width="750" alt="Instagram Stories Concepts">
-</p>
-
+![Instagram](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/instagram-stories-and-feed-concepts-preview.png)
 ---
 
 ## 07. VISUAL CONTENT COLLECTION
