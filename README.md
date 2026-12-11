@@ -219,9 +219,7 @@ Creative concepts:
 
 **Slide 3 — Treat**
 
-<p align="center">
-  <img src="assets/carousels/03-treat.jpg" width="400" alt="Treat Slide">
-</p>
+![Treat](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/03-treat.jpg)
 
 **Slide 4 — Moisturise**
 
