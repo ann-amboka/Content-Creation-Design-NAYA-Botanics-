@@ -223,9 +223,7 @@ Creative concepts:
 
 **Slide 4 — Moisturise**
 
-<p align="center">
-  <img src="assets/carousels/04-moisturise.jpg" width="400" alt="Moisturise Slide">
-</p>
+![Moisture](https://github.com/ann-amboka/Content-Creation-Design-NAYA-Botanics-/blob/main/04-moisturise.jpg)
 
 [View Complete Carousel Preview](assets/carousels/carousel-sequence-preview.jpg)
 
